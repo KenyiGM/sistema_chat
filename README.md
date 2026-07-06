@@ -45,7 +45,7 @@ sistema_chat/
 
 ### 1. Clonar el repositorio
 ```bash
-git clone git clone https://github.com/KenyiGM/sistema_chat.git
+git clone https://github.com/KenyiGM/sistema_chat.git
 cd sistema_chat
 ```
 
